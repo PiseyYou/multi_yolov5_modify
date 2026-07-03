@@ -1,0 +1,13 @@
+# 0525-HM 0306 targeted v2 dep/road
+# G10/G11 replay + non-aug 0306 targeted buckets.
+train: "/media/sdc/server4/yf/multiyolov5/lyy_data/333334_0306_miou_mix_v2/detdata/images/train"
+val: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/detdata/images/val"
+
+segtrain: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HM_0306_TARGETED_V2_DEPROAD/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HM_0306_TARGETED_V2_DEPROAD/segval_quick"
+
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal', 'charging', 'person']
+
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush']

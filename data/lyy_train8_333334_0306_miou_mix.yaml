@@ -1,0 +1,16 @@
+# Custom 8-class detection + 13-class segmentation dataset
+# Mix dataset for mIoU-focused fine-tuning: task_333/task_334 full data + selected 0306 replay.
+train: "/media/sdc/server4/yf/multiyolov5/lyy_data/333334_0306_miou_mix_v2/detdata/images/train"
+val: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/detdata/images/val"
+
+# 分割数据集路径（目录下需包含 segimages/{train,val} 与 seglabels/{train,val}）
+segtrain: "/media/sdc/server4/yf/multiyolov5/lyy_data/333334_0306_miou_mix_v2/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/segdata"
+
+# detection classes
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal','charging','person']
+
+# segmentation classes (index 0 is ignored by CustomSegmentation)
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush' ]

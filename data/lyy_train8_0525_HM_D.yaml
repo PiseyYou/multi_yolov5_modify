@@ -1,0 +1,13 @@
+# 0525-HM-D source-depression + pole-guard dataset
+# Fixed-validation-filtered base + HM-A replay + 400 conservative HM-D hard samples.
+train: "/media/sdc/server4/yf/multiyolov5/lyy_data/333334_0306_miou_mix_v2/detdata/images/train"
+val: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/detdata/images/val"
+
+segtrain: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HM_D_source_depression_pole_guard/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HM_D_source_depression_pole_guard/segval_quick"
+
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal', 'charging', 'person']
+
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush']

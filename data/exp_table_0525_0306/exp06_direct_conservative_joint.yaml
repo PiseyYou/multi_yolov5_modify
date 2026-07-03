@@ -1,0 +1,29 @@
+train: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_0306_EXPERIMENT_TABLE/exp06_direct_conservative_joint/detdata/images/train
+val: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_0306_EXPERIMENT_TABLE/exp06_direct_conservative_joint/detdata/images/val
+segtrain: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_0306_EXPERIMENT_TABLE/exp06_direct_conservative_joint/segdata
+segval: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_0306_EXPERIMENT_TABLE/exp06_direct_conservative_joint/segdata
+nc: 8
+names:
+- pole
+- obstacle_tree
+- fixed_obstacle
+- car
+- static_obstacle
+- animal
+- charging
+- person
+n_segcls: 13
+seg_names:
+- background
+- distant_obstacle
+- lawn
+- road
+- dynamic object
+- static object
+- wall obstacle
+- vehicle obstacle
+- pole
+- Impassable obstacle
+- depression obstacle
+- grass_bush
+- limb_bush

@@ -1,0 +1,29 @@
+train: /media/sdc/server4/yf/multiyolov5/improve_plan2/x5_smoke_lists/det_train_16.txt
+val: /media/sdc/server4/yf/multiyolov5/improve_plan2/x5_smoke_lists/det_val_nonempty_32.txt
+segtrain: /media/sdc/server4/yf/multiyolov5/improve_plan2/x5_smoke_data/segdata
+segval: /media/sdc/server4/yf/multiyolov5/improve_plan2/x5_smoke_data/segdata
+nc: 8
+names:
+- pole
+- obstacle_tree
+- fixed_obstacle
+- car
+- static_obstacle
+- animal
+- charging
+- person
+n_segcls: 13
+seg_names:
+- background
+- distant_obstacle
+- lawn
+- road
+- dynamic object
+- static object
+- wall obstacle
+- vehicle obstacle
+- pole
+- Impassable obstacle
+- depression obstacle
+- grass_bush
+- limb_bush

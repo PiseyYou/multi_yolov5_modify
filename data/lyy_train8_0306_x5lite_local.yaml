@@ -1,0 +1,15 @@
+# X5Lite 本机 0306 数据配置。
+# 只新增给 X5 实验使用，不覆盖既有 333334_0306 配置。
+# 本机镜像来源对应远端 /media/sda1/lhx/multiyolov5/lyy_data/0306。
+
+train: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/detdata/images/train"
+val: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/detdata/images/val"
+
+segtrain: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/segdata"
+
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal', 'charging', 'person']
+
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush']

@@ -1,0 +1,13 @@
+# 0525 + 0605 hedgehog dynamic_object pseudo-mask segmentation fine-tune dataset
+# 0605 hedgehog has detection boxes only; animal class 5 boxes are converted to lyy13 dynamic_object train id 4.
+train: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605/detdata/images/train"
+val: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605/detdata/images/val"
+
+segtrain: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605_dynamic_pseudomask_v2_from_0525/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605_dynamic_pseudomask_v2_from_0525/segdata"
+
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal', 'charging', 'person']
+
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush']

@@ -1,0 +1,12 @@
+train: /media/sdc/server4/yf/remote_val_data_raw/0306_hedgehog_synth_1000/detdata/images/train
+val: /media/sdc/server4/yf/remote_val_data_raw/0306_hedgehog_synth_1000/detdata/images/val
+nc: 8
+names:
+- pole
+- obstacle_tree
+- fixed_obstacle
+- car
+- static_obstacle
+- animal
+- charging
+- person

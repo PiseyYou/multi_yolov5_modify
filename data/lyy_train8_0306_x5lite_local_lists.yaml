@@ -1,0 +1,14 @@
+# X5Lite 本机 0306 数据配置：检测部分使用新增图片列表，绕开旧目录 cache 中的历史路径。
+# 只新增给 X5 实验使用，不覆盖既有 local 配置。
+
+train: "/media/sdc/server4/yf/multiyolov5/improve_plan2/x5_full_lists/det_train_all_local.txt"
+val: "/media/sdc/server4/yf/multiyolov5/improve_plan2/x5_full_lists/det_val_all_local.txt"
+
+segtrain: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/segdata"
+segval: "/media/sdc/server4/yf/multiyolov5_erorr/lyy_data/0306/segdata"
+
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal', 'charging', 'person']
+
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush']

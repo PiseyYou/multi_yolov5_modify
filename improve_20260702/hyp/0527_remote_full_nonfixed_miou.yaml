@@ -1,0 +1,44 @@
+# 0527/a020 remote full non-fixed mIoU fine-tune hyp.
+# 目标：用非 fixedrep remote 标注改善 representative mIoU，同时尽量降低 test_data 门禁漂移。
+lr0: 5.0e-06
+lrf: 0.2
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 0.5
+warmup_momentum: 0.8
+warmup_bias_lr: 0.01
+box: 0.05
+cls: 0.5
+cls_pw: 1.0
+obj: 1.0
+obj_pw: 1.0
+iou_t: 0.2
+anchor_t: 4.0
+fl_gamma: 0.0
+hsv_h: 0.006
+hsv_s: 0.25
+hsv_v: 0.18
+degrees: 0.0
+translate: 0.02
+scale: 0.08
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+mosaic: 0.0
+mixup: 0.0
+
+seg_class_weights:
+  - 1.00
+  - 1.00
+  - 1.08
+  - 1.08
+  - 1.00
+  - 1.04
+  - 1.05
+  - 1.00
+  - 1.08
+  - 1.06
+  - 1.05
+  - 1.03
+  - 1.03

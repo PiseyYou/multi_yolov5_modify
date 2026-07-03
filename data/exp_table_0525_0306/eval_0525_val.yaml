@@ -1,0 +1,12 @@
+train: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605/detdata/images/train
+val: /media/sdc/server4/yf/multiyolov5/lyy_data/0525_HEDGEHOG_0605/detdata/images/val
+nc: 8
+names:
+- pole
+- obstacle_tree
+- fixed_obstacle
+- car
+- static_obstacle
+- animal
+- charging
+- person

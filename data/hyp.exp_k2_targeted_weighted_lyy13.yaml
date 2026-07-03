@@ -1,0 +1,37 @@
+# Exp K2 = Exp K1 targeted data plus mild segmentation class weights.
+# Keep all schedule/augmentation knobs identical to K1 for clean attribution.
+
+lr0: 0.00015
+lrf: 0.2
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 2.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.05
+box: 0.05
+cls: 0.5
+cls_pw: 1.0
+obj: 1.0
+obj_pw: 1.0
+iou_t: 0.20
+anchor_t: 4.0
+fl_gamma: 0.0
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+translate: 0.08
+scale: 0.35
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+mosaic: 0.20
+mixup: 0.0
+
+# seg_names index mapping:
+# 0 background, 1 distant_obstacle, 2 lawn, 3 road,
+# 4 dynamic_object, 5 static_object, 6 wall_obstacle,
+# 7 vehicle_obstacle, 8 pole, 9 impassable_obstacle,
+# 10 depression_obstacle, 11 grass_bush, 12 limb_bush.
+seg_class_weights: [1.0, 1.0, 1.0, 1.0, 2.2, 1.0, 2.2, 1.0, 2.5, 1.0, 1.0, 1.0, 1.0]

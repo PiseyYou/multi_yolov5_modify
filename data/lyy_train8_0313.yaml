@@ -1,0 +1,15 @@
+# Custom 8-class detection + 6-class segmentation dataset
+train: "/media/sda1/lhx/multiyolov5/lyy_data/0313/detdata/images/train"
+val: "/media/sda1/lhx/multiyolov5/lyy_data/0313/detdata/images/val"
+
+# 分割数据集路径（目录下需包含 segimages/{train,val} 与 seglabels/{train,val}）
+segtrain: "/media/sda1/lhx/multiyolov5/lyy_data/0313/segdata"
+segval: "/media/sda1/lhx/multiyolov5/lyy_data/0313/segdata"
+
+# detection classes
+nc: 8
+names: ['pole', 'obstacle_tree', 'fixed_obstacle', 'car', 'static_obstacle', 'animal','charging','person']
+
+# segmentation classes (index 0 is background)
+n_segcls: 13
+seg_names: ['background', 'distant_obstacle', 'lawn', 'road', 'dynamic object', 'static object', 'wall obstacle', 'vehicle obstacle', 'pole', 'Impassable obstacle', 'depression obstacle', 'grass_bush', 'limb_bush' ]

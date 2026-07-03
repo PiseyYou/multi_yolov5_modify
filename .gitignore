@@ -1,0 +1,117 @@
+# Code-only repository policy.
+# Keep source, scripts, documentation, and YAML configs. Exclude datasets,
+# model artifacts, generated experiment outputs, caches, and local metadata.
+
+# Ignore everything by default, then allow code/config/docs below.
+*
+!*/
+!.gitignore
+!*.py
+!*.sh
+!*.md
+!*.yaml
+!*.yml
+!requirements.txt
+!Dockerfile
+
+# Python cache / local runtime
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments / local config
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Editor / local agent metadata
+.vscode/
+.idea/
+.claude/
+.serena/
+.spec-workflow/
+
+# Training outputs, datasets, and experiment artifacts
+runs/
+wandb/
+mlruns/
+lyy_data/
+test_data/
+test_model/
+**/images/
+**/labels/
+**/JPEGImages/
+**/Annotations/
+**/mask*/
+**/masks/
+**/pred*/
+**/visual*/
+**/review_pack*/
+**/checkpoints*/
+**/weights*/
+**/hard_samples*/
+**/p0_hedgehog_minival_annotation_pack*/
+**/x5_full_lists/
+**/x5_smoke_lists/
+**/x5_smoke_data/
+**/*_results/
+**/eval_*/
+**/baseline_*/
+**/distribution_*/
+
+# Model / checkpoint / exported binaries
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.tflite
+*.pb
+*.bin
+*.safetensors
+*.torchscript
+*.mlmodel
+
+# Dataset / tensor / archive / media artifacts
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.lmdb
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webp
+*.tif
+*.tiff
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.cache
+
+# Logs and generated reports
+events.out.tfevents.*
+*.log
